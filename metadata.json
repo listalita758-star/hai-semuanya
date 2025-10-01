@@ -1,0 +1,5 @@
+{
+  "name": "uyelewun ai",
+  "description": "An intuitive web application that allows users to upload an image and use AI-powered text prompts to perform powerful edits, generating a new version of the image based on the instructions.",
+  "requestFramePermissions": []
+}
